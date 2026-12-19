@@ -1,0 +1,1 @@
+Use the fictional family on the GenHacks demo build in airplane mode. Follow [the walkthrough](README.md#try-the-demo) and [narration](DEMO_SCRIPT.md).

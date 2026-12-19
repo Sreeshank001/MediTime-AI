@@ -1,0 +1,1 @@
+Use the isolated demo. Capture dashboard, printed evidence, comparison, mismatch and model results with synthetic fixtures only. Never distribute real patient records. Verify every image before publishing.

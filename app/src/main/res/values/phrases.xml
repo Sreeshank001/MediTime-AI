@@ -1,0 +1,1457 @@
+<resources>
+    <string-array name="phrases_en" translatable="false">
+        <item>Home</item>
+        <item>Medicines</item>
+        <item>Health</item>
+        <item>Calendar</item>
+        <item>More</item>
+        <item>Settings</item>
+        <item>Search</item>
+        <item>Quick add</item>
+        <item>Medicine</item>
+        <item>Reading</item>
+        <item>Health reading</item>
+        <item>Prescription</item>
+        <item>Appointment</item>
+        <item>Expense</item>
+        <item>Back</item>
+        <item>Next</item>
+        <item>Save</item>
+        <item>Cancel</item>
+        <item>Confirm</item>
+        <item>Continue</item>
+        <item>Good morning</item>
+        <item>Good afternoon</item>
+        <item>Good evening</item>
+        <item>No doses today</item>
+        <item>Doses taken</item>
+        <item>Today</item>
+        <item>Day</item>
+        <item>Week</item>
+        <item>Month</item>
+        <item>Year</item>
+        <item>Agenda</item>
+        <item>History</item>
+        <item>Dose history and corrections</item>
+        <item>Family</item>
+        <item>Family profiles</item>
+        <item>New profile</item>
+        <item>Full name</item>
+        <item>Relationship</item>
+        <item>Language</item>
+        <item>Interface language</item>
+        <item>Profile details</item>
+        <item>Save profile</item>
+        <item>Self</item>
+        <item>Mother</item>
+        <item>Father</item>
+        <item>Grandparent</item>
+        <item>Child</item>
+        <item>Spouse</item>
+        <item>Other</item>
+        <item>Gender</item>
+        <item>Blood group</item>
+        <item>Allergies</item>
+        <item>Medical conditions</item>
+        <item>Emergency contacts</item>
+        <item>Preferred hospital</item>
+        <item>Companion</item>
+        <item>Standard</item>
+        <item>Medicine cabinet</item>
+        <item>Document vault</item>
+        <item>Appointments</item>
+        <item>Doctor directory</item>
+        <item>Expenses</item>
+        <item>Treatment &amp; discharge</item>
+        <item>Refill reminders</item>
+        <item>Reports</item>
+        <item>Travel</item>
+        <item>Scan medicine</item>
+        <item>Emergency card</item>
+        <item>Family recordings</item>
+        <item>Widgets</item>
+        <item>Customize home</item>
+        <item>Companion mode</item>
+        <item>Application lock</item>
+        <item>Backup and restore</item>
+        <item>Add medicine</item>
+        <item>Edit medicine</item>
+        <item>Medicine information</item>
+        <item>Medicine name</item>
+        <item>Choose photograph</item>
+        <item>Strength</item>
+        <item>Dosage quantity</item>
+        <item>Dosage unit</item>
+        <item>Additional notes</item>
+        <item>Tablet</item>
+        <item>Capsule</item>
+        <item>Syrup</item>
+        <item>Injection</item>
+        <item>Drops</item>
+        <item>Inhaler</item>
+        <item>Cream</item>
+        <item>Powder</item>
+        <item>Schedule</item>
+        <item>How often?</item>
+        <item>Once daily</item>
+        <item>Twice daily</item>
+        <item>Three daily</item>
+        <item>Custom</item>
+        <item>Specific days</item>
+        <item>Every N days</item>
+        <item>Hourly</item>
+        <item>One time</item>
+        <item>Repeat every week</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+        <item>Clear</item>
+        <item>Times on selected days</item>
+        <item>Reminder time</item>
+        <item>Add time</item>
+        <item>Next reminders</item>
+        <item>Treatment dates</item>
+        <item>Continuous</item>
+        <item>End date</item>
+        <item>Treatment days</item>
+        <item>Instructions</item>
+        <item>Before food</item>
+        <item>After food</item>
+        <item>With food</item>
+        <item>Empty stomach</item>
+        <item>No preference</item>
+        <item>Custom instructions</item>
+        <item>Inventory</item>
+        <item>Enable stock tracking</item>
+        <item>Current stock</item>
+        <item>Consumed per dose</item>
+        <item>Low-stock threshold</item>
+        <item>Review medicine</item>
+        <item>Save medicine</item>
+        <item>TAKEN</item>
+        <item>SNOOZE</item>
+        <item>SKIP</item>
+        <item>Taken</item>
+        <item>Skip</item>
+        <item>Skipped</item>
+        <item>Missed</item>
+        <item>Upcoming</item>
+        <item>Snooze</item>
+        <item>Snooze reminder</item>
+        <item>Skip this dose?</item>
+        <item>Reason (optional)</item>
+        <item>Medicine reminder</item>
+        <item>Unlock to review</item>
+        <item>All</item>
+        <item>Active</item>
+        <item>Paused</item>
+        <item>Completed</item>
+        <item>Low stock</item>
+        <item>Expired</item>
+        <item>Expiring soon</item>
+        <item>Search medicines</item>
+        <item>Alarm diagnostics</item>
+        <item>Alarm settings</item>
+        <item>Voice and language</item>
+        <item>Appearance</item>
+        <item>Accessibility</item>
+        <item>Privacy and data</item>
+        <item>Elderly mode</item>
+        <item>Add reading</item>
+        <item>Add appointment</item>
+        <item>Add document</item>
+        <item>Add expense</item>
+        <item>Add batch</item>
+        <item>Save reading</item>
+        <item>Save appointment</item>
+        <item>Save expense</item>
+        <item>Save document</item>
+        <item>Save batch</item>
+        <item>Blood pressure</item>
+        <item>Blood glucose</item>
+        <item>Heart rate</item>
+        <item>Weight</item>
+        <item>Temperature</item>
+        <item>Oxygen saturation</item>
+        <item>Height</item>
+        <item>Water</item>
+        <item>Sleep</item>
+        <item>Amount</item>
+        <item>Value</item>
+        <item>Unit</item>
+        <item>Notes</item>
+        <item>Doctor name</item>
+        <item>Alarm health</item>
+        <item>Check again</item>
+        <item>Set up reminders</item>
+        <item>Select at least one day of the week.</item>
+        <item>Enter a name, positive quantity and unit.</item>
+        <item>Choose a future reminder.</item>
+        <item>Dose per reminder</item>
+        <item>Quantity</item>
+        <item>Choose unit</item>
+        <item>Custom unit</item>
+        <item>Take {dose}</item>
+        <item>Enter the amount for one reminder. Strength is listed separately.</item>
+        <item>tablet</item>
+        <item>tablets</item>
+        <item>capsule</item>
+        <item>capsules</item>
+        <item>drop</item>
+        <item>drops</item>
+        <item>unit</item>
+        <item>units</item>
+        <item>puff</item>
+        <item>puffs</item>
+        <item>patch</item>
+        <item>patches</item>
+        <item>spray</item>
+        <item>sprays</item>
+        <item>sachet</item>
+        <item>sachets</item>
+        <item>Scheduled</item>
+        <item>Last recorded</item>
+        <item>Last scheduling issue</item>
+        <item>Close</item>
+        <item>Remove photograph</item>
+        <item>Mon–Fri</item>
+        <item>Sat–Sun</item>
+        <item>Preview if resumed</item>
+        <item>Choose an interval from 1 to 365.</item>
+        <item>Each time must be unique.</item>
+        <item>Check treatment dates and duration.</item>
+        <item>No reminders fit these dates. Change the days, times or end date.</item>
+        <item>Enter instructions.</item>
+        <item>Use nonnegative quantities, up to three decimals and positive consumption.</item>
+        <item>Remove last time</item>
+        <item>Every N hours</item>
+        <item>Review group confirmation</item>
+        <item>Minutes (1–1440)</item>
+        <item>Notifications blocked · Check settings</item>
+        <item>Timing may be delayed · Check settings</item>
+        <item>Notification only · Check settings</item>
+        <item>Open to review, snooze or record a dose</item>
+        <item>MediTime reminder</item>
+        <item>Review reminder</item>
+        <item>Open MediTime to review your calendar</item>
+        <item>Open MediTime to repair reminders</item>
+        <item>Out of stock</item>
+        <item>Low medicine supply</item>
+        <item>Review inventory in MediTime</item>
+        <item>Calendar reminder</item>
+        <item>Inventory date</item>
+        <item>Measurement reminder</item>
+        <item>Course end date</item>
+        <item>Never miss your medicine.</item>
+        <item>Manage your daily medication schedule.</item>
+        <item>Your health data stays on your device.</item>
+        <item>Set reminders that ring even when you’re offline.</item>
+        <item>See upcoming doses, record each intake and track your supply.</item>
+        <item>No account or internet needed. Your records and photos stay in private storage.</item>
+        <item>On</item>
+        <item>Off</item>
+        <item>Next reminder</item>
+        <item>No reminders scheduled</item>
+        <item>Last playback started</item>
+        <item>Notifications</item>
+        <item>Show a reminder and open dose actions.</item>
+        <item>Alarms and reminders</item>
+        <item>Without exact access, reminders may arrive late or only show a notification.</item>
+        <item>Full screen</item>
+        <item>Show the alarm over the lock screen. Otherwise look for a notification.</item>
+        <item>Battery settings</item>
+        <item>Grant permission</item>
+        <item>Test alarm in 30 seconds</item>
+        <item>Repair and reschedule alarms</item>
+        <item>Sort by</item>
+        <item>No matching medicines</item>
+        <item>Change a filter or add a medicine.</item>
+        <item>Tap + to add a medicine and choose reminder days.</item>
+        <item>Dots under dates show scheduled doses.</item>
+        <item>No doses on this day</item>
+        <item>remaining</item>
+        <item>missed</item>
+        <item>Reminder due</item>
+        <item>Next tomorrow</item>
+        <item>Stock tracking off</item>
+        <item>Tracking enabled · Disable</item>
+        <item>Days including start</item>
+        <item>Alarms</item>
+        <item>Voice</item>
+        <item>Privacy</item>
+        <item>About MediTime</item>
+        <item>About</item>
+        <item>Theme</item>
+        <item>System</item>
+        <item>Light</item>
+        <item>Dark</item>
+        <item>24-hour time</item>
+        <item>Voice reminders</item>
+        <item>Spoken language</item>
+        <item>Speech speed</item>
+        <item>Preview offline voice</item>
+        <item>System alarm sound</item>
+        <item>Change selected ringtone</item>
+        <item>Restore default sound</item>
+        <item>Vibration</item>
+        <item>Ring duration · seconds</item>
+        <item>Default snooze · minutes</item>
+        <item>Repeat every · minutes</item>
+        <item>Maximum repeats</item>
+        <item>Mark missed after · minutes</item>
+        <item>Hide details when locked</item>
+        <item>Disable spoken medicine details</item>
+        <item>Erase all data</item>
+        <item>Erase all data?</item>
+        <item>This cannot be undone. All reminders will stop.</item>
+        <item>Use a decimal point and no thousands separators.</item>
+        <item>Saved. Check alarm settings.</item>
+        <item>Check alarm scheduling</item>
+        <item>Brand</item>
+        <item>Generic name</item>
+        <item>Type</item>
+        <item>Manufacturer</item>
+        <item>Batch number</item>
+        <item>Manufactured</item>
+        <item>Low threshold</item>
+        <item>Purchased</item>
+        <item>Price</item>
+        <item>Location</item>
+        <item>Sharing</item>
+        <item>Alert days</item>
+        <item>Category</item>
+        <item>Doctor</item>
+        <item>Hospital</item>
+        <item>Follow-up</item>
+        <item>Tags</item>
+        <item>Specialization</item>
+        <item>Clinic</item>
+        <item>Address</item>
+        <item>Phone</item>
+        <item>Consultation fee</item>
+        <item>Reason</item>
+        <item>Reminders</item>
+        <item>Repeat days</item>
+        <item>Repeat until</item>
+        <item>Diastolic</item>
+        <item>Pulse</item>
+        <item>Context</item>
+        <item>Target minimum</item>
+        <item>Target maximum</item>
+        <item>Currency</item>
+        <item>Provider</item>
+        <item>Payment method</item>
+        <item>Destination</item>
+        <item>Return date</item>
+        <item>Return time</item>
+        <item>Home zone</item>
+        <item>Destination zone</item>
+        <item>Extra days</item>
+        <item>Profiles</item>
+        <item>Pharmacy</item>
+        <item>Assignment</item>
+        <item>Schedule ID</item>
+        <item>Document title</item>
+        <item>Measurement</item>
+        <item>Trip name</item>
+        <item>Description</item>
+        <item>Recording name</item>
+        <item>Treatment group</item>
+        <item>Blood test</item>
+        <item>X-ray</item>
+        <item>Discharge summary</item>
+        <item>Medical bill</item>
+        <item>Vaccination</item>
+        <item>Insurance</item>
+        <item>Doctor consultation</item>
+        <item>Laboratory</item>
+        <item>Equipment</item>
+        <item>Add prescribed stage</item>
+        <item>Add prescription</item>
+        <item>Archive</item>
+        <item>Check birth date</item>
+        <item>Choose QR image</item>
+        <item>Choose profile photo</item>
+        <item>Choose what to display</item>
+        <item>Complete summary</item>
+        <item>Confirm movement</item>
+        <item>Confirm prescribed stage</item>
+        <item>Correct record</item>
+        <item>Correct stock</item>
+        <item>Create emergency QR</item>
+        <item>Crop edges 5%</item>
+        <item>Default currency</item>
+        <item>Delete</item>
+        <item>Delete profile</item>
+        <item>Delete record</item>
+        <item>Detach</item>
+        <item>Dismiss test alarm</item>
+        <item>Document unavailable</item>
+        <item>Edit profile and contacts</item>
+        <item>Edit record</item>
+        <item>Export selected period as CSV</item>
+        <item>Filters</item>
+        <item>Full history</item>
+        <item>Height in mm</item>
+        <item>Idle timeout · minutes</item>
+        <item>Import image or PDF</item>
+        <item>Include in PDF</item>
+        <item>Inspect backup</item>
+        <item>Last 7 days</item>
+        <item>Medicine label</item>
+        <item>Monthly budget (optional)</item>
+        <item>Monthly budget reached</item>
+        <item>New storage location</item>
+        <item>No matching events.</item>
+        <item>No matching records.</item>
+        <item>No readings for these dates.</item>
+        <item>No results</item>
+        <item>No widgets installed</item>
+        <item>Outside your entered range</item>
+        <item>PDF reports</item>
+        <item>Packing PDF</item>
+        <item>Photograph label</item>
+        <item>Photograph page</item>
+        <item>Prescribed dosage with unit</item>
+        <item>Preview A4 sheet</item>
+        <item>Preview report</item>
+        <item>Previous</item>
+        <item>Print</item>
+        <item>Profile preferences</item>
+        <item>QR label</item>
+        <item>Record consultation expense</item>
+        <item>Record message</item>
+        <item>Record purchase expense</item>
+        <item>Record unavailable</item>
+        <item>Refill</item>
+        <item>Remove draft stage</item>
+        <item>Review and activate</item>
+        <item>Review interrupted restore</item>
+        <item>Review replacement</item>
+        <item>Rotate</item>
+        <item>Save budget</item>
+        <item>Save copy</item>
+        <item>Save encrypted file</item>
+        <item>Scan medicine label</item>
+        <item>Schedule follow-up</item>
+        <item>Share</item>
+        <item>Show more</item>
+        <item>Show photo on screen</item>
+        <item>Stock movements</item>
+        <item>Stop recording</item>
+        <item>Travellers</item>
+        <item>Treatment timeline</item>
+        <item>Unlock MediTime</item>
+        <item>Upcoming reminders</item>
+        <item>Use PIN</item>
+        <item>Use biometric</item>
+        <item>Verified contents</item>
+        <item>Wallet PDF · selected text</item>
+        <item>Width in mm</item>
+        <item>Your home</item>
+        <item>Scan</item>
+        <item>Insights</item>
+        <item>Scan &amp; compare</item>
+        <item>Take photo</item>
+        <item>Packaging</item>
+        <item>Recognized lines</item>
+        <item>Verify every field</item>
+        <item>Dose with unit</item>
+        <item>Times per day</item>
+        <item>Times (HH:mm, comma separated)</item>
+        <item>Days</item>
+        <item>Food instructions</item>
+        <item>Plan comparison</item>
+        <item>Review new plan</item>
+        <item>Defer and keep current schedule</item>
+        <item>Back to recognized lines</item>
+        <item>Doctor clarification PDF</item>
+        <item>Privacy &amp; AI transparency</item>
+        <item>Week ahead</item>
+        <item>Scheduled and recorded</item>
+        <item>Possible strength mismatch</item>
+        <item>Possible name mismatch</item>
+        <item>Printed expiry has passed</item>
+        <item>Insufficient information</item>
+        <item>Compare with saved medicine</item>
+        <item>How Rhythm learns</item>
+        <item>Which reminders need a closer look?</item>
+        <item>My history</item>
+        <item>Sample data</item>
+        <item>Unconfirmed reminders</item>
+    </string-array>
+    <string-array name="phrases_hi" translatable="false">
+        <item>होम</item>
+        <item>दवाएँ</item>
+        <item>स्वास्थ्य</item>
+        <item>कैलेंडर</item>
+        <item>और</item>
+        <item>सेटिंग्स</item>
+        <item>खोजें</item>
+        <item>तुरंत जोड़ें</item>
+        <item>दवा</item>
+        <item>माप</item>
+        <item>स्वास्थ्य माप</item>
+        <item>पर्चा</item>
+        <item>अपॉइंटमेंट</item>
+        <item>खर्च</item>
+        <item>वापस</item>
+        <item>आगे</item>
+        <item>सहेजें</item>
+        <item>रद्द करें</item>
+        <item>पुष्टि करें</item>
+        <item>जारी रखें</item>
+        <item>सुप्रभात</item>
+        <item>नमस्कार</item>
+        <item>शुभ संध्या</item>
+        <item>आज कोई खुराक नहीं</item>
+        <item>ली गई खुराकें</item>
+        <item>आज</item>
+        <item>दिन</item>
+        <item>सप्ताह</item>
+        <item>महीना</item>
+        <item>वर्ष</item>
+        <item>कार्यसूची</item>
+        <item>इतिहास</item>
+        <item>खुराक इतिहास और सुधार</item>
+        <item>परिवार</item>
+        <item>परिवार के सदस्य</item>
+        <item>नया प्रोफ़ाइल</item>
+        <item>पूरा नाम</item>
+        <item>रिश्ता</item>
+        <item>भाषा</item>
+        <item>ऐप की भाषा</item>
+        <item>प्रोफ़ाइल विवरण</item>
+        <item>प्रोफ़ाइल सहेजें</item>
+        <item>स्वयं</item>
+        <item>माता</item>
+        <item>पिता</item>
+        <item>दादा-दादी या नाना-नानी</item>
+        <item>बच्चा</item>
+        <item>जीवनसाथी</item>
+        <item>अन्य</item>
+        <item>लिंग</item>
+        <item>रक्त समूह</item>
+        <item>एलर्जी</item>
+        <item>चिकित्सा स्थितियाँ</item>
+        <item>आपातकालीन संपर्क</item>
+        <item>पसंदीदा अस्पताल</item>
+        <item>सहायक</item>
+        <item>सामान्य</item>
+        <item>दवा भंडार</item>
+        <item>दस्तावेज़ भंडार</item>
+        <item>अपॉइंटमेंट</item>
+        <item>डॉक्टर सूची</item>
+        <item>खर्चे</item>
+        <item>उपचार और छुट्टी</item>
+        <item>दवा भरने की याद</item>
+        <item>रिपोर्ट</item>
+        <item>यात्रा</item>
+        <item>दवा स्कैन करें</item>
+        <item>आपातकालीन कार्ड</item>
+        <item>पारिवारिक रिकॉर्डिंग</item>
+        <item>विजेट</item>
+        <item>होम स्क्रीन बदलें</item>
+        <item>सहायक मोड</item>
+        <item>ऐप लॉक</item>
+        <item>बैकअप और पुनर्स्थापना</item>
+        <item>दवा जोड़ें</item>
+        <item>दवा बदलें</item>
+        <item>दवा की जानकारी</item>
+        <item>दवा का नाम</item>
+        <item>फ़ोटो चुनें</item>
+        <item>दवा की शक्ति</item>
+        <item>खुराक की मात्रा</item>
+        <item>खुराक की इकाई</item>
+        <item>अतिरिक्त नोट्स</item>
+        <item>गोली</item>
+        <item>कैप्सूल</item>
+        <item>सिरप</item>
+        <item>इंजेक्शन</item>
+        <item>बूँदें</item>
+        <item>इनहेलर</item>
+        <item>क्रीम</item>
+        <item>पाउडर</item>
+        <item>समय सारणी</item>
+        <item>कितनी बार?</item>
+        <item>दिन में एक बार</item>
+        <item>दिन में दो बार</item>
+        <item>दिन में तीन बार</item>
+        <item>अपना विकल्प</item>
+        <item>चुने हुए दिन</item>
+        <item>हर कुछ दिन</item>
+        <item>घंटों के अंतराल पर</item>
+        <item>एक बार</item>
+        <item>हर सप्ताह दोहराएँ</item>
+        <item>सोमवार</item>
+        <item>मंगलवार</item>
+        <item>बुधवार</item>
+        <item>गुरुवार</item>
+        <item>शुक्रवार</item>
+        <item>शनिवार</item>
+        <item>रविवार</item>
+        <item>हटाएँ</item>
+        <item>चुने हुए दिनों का समय</item>
+        <item>याद दिलाने का समय</item>
+        <item>समय जोड़ें</item>
+        <item>अगले रिमाइंडर</item>
+        <item>उपचार की तारीखें</item>
+        <item>लगातार</item>
+        <item>अंतिम दिन</item>
+        <item>उपचार के दिन</item>
+        <item>निर्देश</item>
+        <item>भोजन से पहले</item>
+        <item>भोजन के बाद</item>
+        <item>भोजन के साथ</item>
+        <item>खाली पेट</item>
+        <item>कोई प्राथमिकता नहीं</item>
+        <item>अपने निर्देश</item>
+        <item>भंडार</item>
+        <item>स्टॉक की गिनती शुरू करें</item>
+        <item>मौजूदा स्टॉक</item>
+        <item>प्रति खुराक मात्रा</item>
+        <item>कम स्टॉक की सीमा</item>
+        <item>दवा की समीक्षा</item>
+        <item>दवा सहेजें</item>
+        <item>ले ली</item>
+        <item>फिर याद दिलाएँ</item>
+        <item>छोड़ें</item>
+        <item>ली गई</item>
+        <item>छोड़ें</item>
+        <item>छोड़ी गई</item>
+        <item>छूट गई</item>
+        <item>आगामी</item>
+        <item>फिर याद दिलाएँ</item>
+        <item>फिर याद दिलाएँ</item>
+        <item>इस खुराक को छोड़ें?</item>
+        <item>कारण (वैकल्पिक)</item>
+        <item>दवा की याद</item>
+        <item>देखने के लिए अनलॉक करें</item>
+        <item>सभी</item>
+        <item>सक्रिय</item>
+        <item>रोकी गई</item>
+        <item>पूरी हुई</item>
+        <item>कम स्टॉक</item>
+        <item>समाप्त</item>
+        <item>जल्द समाप्त</item>
+        <item>दवाएँ खोजें</item>
+        <item>अलार्म की जाँच</item>
+        <item>अलार्म सेटिंग्स</item>
+        <item>आवाज़ और भाषा</item>
+        <item>दिखावट</item>
+        <item>सुगमता</item>
+        <item>गोपनीयता और डेटा</item>
+        <item>वरिष्ठ मोड</item>
+        <item>माप जोड़ें</item>
+        <item>अपॉइंटमेंट जोड़ें</item>
+        <item>दस्तावेज़ जोड़ें</item>
+        <item>खर्च जोड़ें</item>
+        <item>बैच जोड़ें</item>
+        <item>माप सहेजें</item>
+        <item>अपॉइंटमेंट सहेजें</item>
+        <item>खर्च सहेजें</item>
+        <item>दस्तावेज़ सहेजें</item>
+        <item>बैच सहेजें</item>
+        <item>रक्तचाप</item>
+        <item>रक्त शर्करा</item>
+        <item>हृदय गति</item>
+        <item>वज़न</item>
+        <item>तापमान</item>
+        <item>ऑक्सीजन स्तर</item>
+        <item>ऊँचाई</item>
+        <item>पानी</item>
+        <item>नींद</item>
+        <item>राशि</item>
+        <item>मान</item>
+        <item>इकाई</item>
+        <item>नोट्स</item>
+        <item>डॉक्टर का नाम</item>
+        <item>अलार्म स्थिति</item>
+        <item>फिर जाँचें</item>
+        <item>रिमाइंडर सेट करें</item>
+        <item>सप्ताह का एक दिन चुनें।</item>
+        <item>नाम, धनात्मक मात्रा और इकाई भरें।</item>
+        <item>आगे का समय चुनें।</item>
+        <item>हर बार की खुराक</item>
+        <item>मात्रा</item>
+        <item>इकाई चुनें</item>
+        <item>अपनी इकाई</item>
+        <item>{dose} लें</item>
+        <item>एक बार की मात्रा दर्ज करें। दवा की शक्ति अलग है।</item>
+        <item>गोली</item>
+        <item>गोलियाँ</item>
+        <item>कैप्सूल</item>
+        <item>कैप्सूल</item>
+        <item>बूँद</item>
+        <item>बूँदें</item>
+        <item>यूनिट</item>
+        <item>यूनिट</item>
+        <item>पफ</item>
+        <item>पफ</item>
+        <item>पैच</item>
+        <item>पैच</item>
+        <item>स्प्रे</item>
+        <item>स्प्रे</item>
+        <item>पाउच</item>
+        <item>पाउच</item>
+        <item>निर्धारित समय</item>
+        <item>पिछली प्रविष्टि</item>
+        <item>पिछली अलार्म समस्या</item>
+        <item>बंद करें</item>
+        <item>फ़ोटो हटाएँ</item>
+        <item>सोम–शुक्र</item>
+        <item>शनि–रवि</item>
+        <item>दोबारा शुरू करने पर</item>
+        <item>1 से 365 के बीच अंतराल चुनें।</item>
+        <item>हर समय अलग होना चाहिए।</item>
+        <item>इलाज की तारीखें और अवधि जाँचें।</item>
+        <item>इस अवधि में कोई रिमाइंडर नहीं है। दिन, समय या अंतिम तारीख बदलें।</item>
+        <item>निर्देश दर्ज करें।</item>
+        <item>ऋणात्मक मात्रा न दें। तीन दशमलव तक लिखें और खपत शून्य से अधिक रखें।</item>
+        <item>अंतिम समय हटाएँ</item>
+        <item>हर N घंटे</item>
+        <item>समूह की पुष्टि जाँचें</item>
+        <item>मिनट (1–1440)</item>
+        <item>सूचनाएँ बंद हैं · सेटिंग देखें</item>
+        <item>देरी हो सकती है · सेटिंग देखें</item>
+        <item>केवल सूचना · सेटिंग देखें</item>
+        <item>देखने, टालने या खुराक दर्ज करने के लिए खोलें</item>
+        <item>MediTime रिमाइंडर</item>
+        <item>रिमाइंडर देखें</item>
+        <item>कैलेंडर के लिए MediTime खोलें</item>
+        <item>रिमाइंडर ठीक करने के लिए MediTime खोलें</item>
+        <item>स्टॉक खत्म</item>
+        <item>दवा कम है</item>
+        <item>MediTime में स्टॉक देखें</item>
+        <item>कैलेंडर रिमाइंडर</item>
+        <item>स्टॉक की तारीख</item>
+        <item>माप रिमाइंडर</item>
+        <item>इलाज की अंतिम तारीख</item>
+        <item>अपनी दवा कभी न भूलें।</item>
+        <item>अपनी रोज़ की दवाओं का समय तय करें।</item>
+        <item>आपकी स्वास्थ्य जानकारी आपके डिवाइस पर रहती है।</item>
+        <item>ऑफ़लाइन भी बजने वाले रिमाइंडर लगाएँ।</item>
+        <item>आने वाली खुराक देखें, दवा लेने का समय दर्ज करें और स्टॉक जाँचें।</item>
+        <item>खाते या इंटरनेट की ज़रूरत नहीं है। रिकॉर्ड और फ़ोटो निजी स्टोरेज में रहते हैं।</item>
+        <item>चालू</item>
+        <item>बंद</item>
+        <item>अगला रिमाइंडर</item>
+        <item>कोई रिमाइंडर नहीं है</item>
+        <item>पिछली बार अलार्म बजा</item>
+        <item>सूचनाएँ</item>
+        <item>रिमाइंडर देखें और खुराक के विकल्प खोलें।</item>
+        <item>अलार्म और रिमाइंडर</item>
+        <item>सटीक समय की अनुमति के बिना देर हो सकती है या केवल सूचना दिख सकती है।</item>
+        <item>पूरी स्क्रीन</item>
+        <item>लॉक स्क्रीन पर अलार्म दिखाएँ। अन्यथा सूचना देखें।</item>
+        <item>बैटरी सेटिंग</item>
+        <item>अनुमति दें</item>
+        <item>30 सेकंड में अलार्म जाँचें</item>
+        <item>अलार्म ठीक करके फिर सेट करें</item>
+        <item>क्रम चुनें</item>
+        <item>कोई दवा नहीं मिली</item>
+        <item>फ़िल्टर बदलें या दवा जोड़ें।</item>
+        <item>दवा जोड़ने और दिन चुनने के लिए + दबाएँ।</item>
+        <item>तारीख के नीचे बिंदु तय खुराक दिखाते हैं।</item>
+        <item>आज कोई खुराक नहीं है</item>
+        <item>बाकी</item>
+        <item>छूटीं</item>
+        <item>खुराक का समय</item>
+        <item>अगली खुराक कल</item>
+        <item>स्टॉक की निगरानी बंद है</item>
+        <item>निगरानी चालू है · बंद करें</item>
+        <item>पहले दिन सहित कुल दिन</item>
+        <item>अलार्म</item>
+        <item>आवाज़</item>
+        <item>गोपनीयता</item>
+        <item>MediTime के बारे में</item>
+        <item>जानकारी</item>
+        <item>थीम</item>
+        <item>सिस्टम</item>
+        <item>हल्की</item>
+        <item>गहरी</item>
+        <item>24 घंटे का समय</item>
+        <item>बोलकर याद दिलाएँ</item>
+        <item>बोलने की भाषा</item>
+        <item>बोलने की गति</item>
+        <item>ऑफ़लाइन आवाज़ सुनें</item>
+        <item>सिस्टम अलार्म ध्वनि</item>
+        <item>चुनी हुई धुन बदलें</item>
+        <item>मूल धुन लगाएँ</item>
+        <item>कंपन</item>
+        <item>अलार्म की अवधि · सेकंड</item>
+        <item>टालने का समय · मिनट</item>
+        <item>दोहराने का अंतराल · मिनट</item>
+        <item>अधिकतम दोहराव</item>
+        <item>इतनी देर बाद छूटी मानें · मिनट</item>
+        <item>लॉक होने पर विवरण छिपाएँ</item>
+        <item>दवा का विवरण बोलना बंद करें</item>
+        <item>सारा डेटा मिटाएँ</item>
+        <item>सारा डेटा मिटाएँ?</item>
+        <item>इसे वापस नहीं लिया जा सकता। सभी रिमाइंडर बंद हो जाएँगे।</item>
+        <item>दशमलव बिंदु का उपयोग करें और हज़ार के लिए कॉमा न लगाएँ।</item>
+        <item>सहेजा गया। अलार्म सेटिंग जाँचें।</item>
+        <item>अलार्म का समय जाँचें</item>
+        <item>ब्रांड</item>
+        <item>जेनेरिक नाम</item>
+        <item>प्रकार</item>
+        <item>निर्माता</item>
+        <item>बैच नंबर</item>
+        <item>निर्माण तिथि</item>
+        <item>न्यूनतम सीमा</item>
+        <item>खरीद तिथि</item>
+        <item>मूल्य</item>
+        <item>स्थान</item>
+        <item>साझा करना</item>
+        <item>सूचना के दिन</item>
+        <item>श्रेणी</item>
+        <item>डॉक्टर</item>
+        <item>अस्पताल</item>
+        <item>अगली मुलाकात</item>
+        <item>टैग</item>
+        <item>विशेषज्ञता</item>
+        <item>क्लिनिक</item>
+        <item>पता</item>
+        <item>फ़ोन</item>
+        <item>परामर्श शुल्क</item>
+        <item>कारण</item>
+        <item>रिमाइंडर</item>
+        <item>दोहराने का अंतराल (दिन)</item>
+        <item>इस तारीख तक दोहराएँ</item>
+        <item>डायस्टोलिक</item>
+        <item>नाड़ी</item>
+        <item>परिस्थिति</item>
+        <item>न्यूनतम लक्ष्य</item>
+        <item>अधिकतम लक्ष्य</item>
+        <item>मुद्रा</item>
+        <item>सेवा प्रदाता</item>
+        <item>भुगतान का तरीका</item>
+        <item>गंतव्य</item>
+        <item>वापसी की तारीख</item>
+        <item>वापसी का समय</item>
+        <item>घर का समय क्षेत्र</item>
+        <item>गंतव्य समय क्षेत्र</item>
+        <item>अतिरिक्त दिन</item>
+        <item>प्रोफ़ाइल</item>
+        <item>दवा की दुकान</item>
+        <item>किसके लिए</item>
+        <item>समय सारणी आईडी</item>
+        <item>दस्तावेज़ का शीर्षक</item>
+        <item>माप</item>
+        <item>यात्रा का नाम</item>
+        <item>विवरण</item>
+        <item>रिकॉर्डिंग का नाम</item>
+        <item>उपचार समूह</item>
+        <item>रक्त जाँच</item>
+        <item>एक्स-रे</item>
+        <item>डिस्चार्ज सारांश</item>
+        <item>चिकित्सा बिल</item>
+        <item>टीकाकरण</item>
+        <item>बीमा</item>
+        <item>डॉक्टर से परामर्श</item>
+        <item>प्रयोगशाला</item>
+        <item>उपकरण</item>
+        <item>निर्धारित चरण जोड़ें</item>
+        <item>पर्चा जोड़ें</item>
+        <item>संग्रहित करें</item>
+        <item>जन्म तिथि जाँचें</item>
+        <item>QR छवि चुनें</item>
+        <item>प्रोफ़ाइल फ़ोटो चुनें</item>
+        <item>दिखाने के लिए चुनें</item>
+        <item>पूरा सारांश</item>
+        <item>स्टॉक परिवर्तन की पुष्टि करें</item>
+        <item>निर्धारित चरण की पुष्टि करें</item>
+        <item>रिकॉर्ड सुधारें</item>
+        <item>स्टॉक सुधारें</item>
+        <item>आपातकालीन QR बनाएँ</item>
+        <item>किनारे 5% काटें</item>
+        <item>डिफ़ॉल्ट मुद्रा</item>
+        <item>मिटाएँ</item>
+        <item>प्रोफ़ाइल मिटाएँ</item>
+        <item>रिकॉर्ड मिटाएँ</item>
+        <item>अलग करें</item>
+        <item>टेस्ट अलार्म बंद करें</item>
+        <item>दस्तावेज़ उपलब्ध नहीं है</item>
+        <item>प्रोफ़ाइल और संपर्क बदलें</item>
+        <item>रिकॉर्ड बदलें</item>
+        <item>चुनी अवधि का CSV बनाएँ</item>
+        <item>फ़िल्टर</item>
+        <item>पूरा इतिहास</item>
+        <item>ऊँचाई (मिमी)</item>
+        <item>निष्क्रिय समय · मिनट</item>
+        <item>छवि या PDF जोड़ें</item>
+        <item>PDF में शामिल करें</item>
+        <item>बैकअप जाँचें</item>
+        <item>पिछले 7 दिन</item>
+        <item>दवा लेबल</item>
+        <item>मासिक बजट (वैकल्पिक)</item>
+        <item>मासिक बजट पूरा हुआ</item>
+        <item>नया भंडारण स्थान</item>
+        <item>कोई घटना नहीं मिली।</item>
+        <item>कोई रिकॉर्ड नहीं मिला।</item>
+        <item>इन तारीखों पर कोई माप नहीं है।</item>
+        <item>कोई परिणाम नहीं</item>
+        <item>कोई विजेट नहीं जोड़ा गया</item>
+        <item>आपकी सीमा के बाहर</item>
+        <item>PDF रिपोर्ट</item>
+        <item>पैकिंग PDF</item>
+        <item>लेबल की फ़ोटो लें</item>
+        <item>पेज की फ़ोटो लें</item>
+        <item>इकाई सहित निर्धारित खुराक</item>
+        <item>A4 पृष्ठ देखें</item>
+        <item>रिपोर्ट देखें</item>
+        <item>पिछला</item>
+        <item>प्रिंट करें</item>
+        <item>प्रोफ़ाइल प्राथमिकताएँ</item>
+        <item>QR लेबल</item>
+        <item>परामर्श खर्च दर्ज करें</item>
+        <item>संदेश रिकॉर्ड करें</item>
+        <item>खरीद खर्च दर्ज करें</item>
+        <item>रिकॉर्ड उपलब्ध नहीं है</item>
+        <item>फिर भरें</item>
+        <item>मसौदा चरण हटाएँ</item>
+        <item>जाँचकर चालू करें</item>
+        <item>अधूरी बहाली जाँचें</item>
+        <item>बदलाव जाँचें</item>
+        <item>घुमाएँ</item>
+        <item>बजट सहेजें</item>
+        <item>प्रति सहेजें</item>
+        <item>एन्क्रिप्टेड फ़ाइल सहेजें</item>
+        <item>दवा लेबल स्कैन करें</item>
+        <item>अगली मुलाकात तय करें</item>
+        <item>साझा करें</item>
+        <item>और दिखाएँ</item>
+        <item>स्क्रीन पर फ़ोटो दिखाएँ</item>
+        <item>स्टॉक के बदलाव</item>
+        <item>रिकॉर्डिंग रोकें</item>
+        <item>यात्री</item>
+        <item>उपचार क्रम</item>
+        <item>MediTime अनलॉक करें</item>
+        <item>आने वाले रिमाइंडर</item>
+        <item>पिन का उपयोग करें</item>
+        <item>बायोमेट्रिक का उपयोग करें</item>
+        <item>सत्यापित सामग्री</item>
+        <item>वॉलेट PDF · चुना पाठ</item>
+        <item>चौड़ाई (मिमी)</item>
+        <item>आपका होम पेज</item>
+        <item>स्कैन</item>
+        <item>विश्लेषण</item>
+        <item>स्कैन और तुलना करें</item>
+        <item>फ़ोटो लें</item>
+        <item>पैकेट</item>
+        <item>पहचानी गई पंक्तियाँ</item>
+        <item>हर जानकारी जाँचें</item>
+        <item>इकाई सहित खुराक</item>
+        <item>हर दिन कितनी बार</item>
+        <item>समय (HH:mm, कॉमा से अलग)</item>
+        <item>दिन</item>
+        <item>भोजन के निर्देश</item>
+        <item>योजना की तुलना</item>
+        <item>नई योजना जाँचें</item>
+        <item>अभी टालें और पुराना समय रखें</item>
+        <item>पहचानी पंक्तियों पर लौटें</item>
+        <item>डॉक्टर के लिए प्रश्न PDF</item>
+        <item>गोपनीयता और AI पारदर्शिता</item>
+        <item>आने वाला सप्ताह</item>
+        <item>तय और दर्ज</item>
+        <item>शक्ति में अंतर संभव है</item>
+        <item>नाम में अंतर संभव है</item>
+        <item>छपी समाप्ति तिथि बीत गई</item>
+        <item>अपर्याप्त जानकारी</item>
+        <item>सहेजी गई दवा से तुलना करें</item>
+        <item>मॉडल कैसे सीखता है</item>
+        <item>किन रिमाइंडरों पर ध्यान दें?</item>
+        <item>मेरा इतिहास</item>
+        <item>उदाहरण डेटा</item>
+        <item>अपुष्ट रिमाइंडर</item>
+    </string-array>
+    <string-array name="phrases_te" translatable="false">
+        <item>హోమ్</item>
+        <item>మందులు</item>
+        <item>ఆరోగ్యం</item>
+        <item>క్యాలెండర్</item>
+        <item>మరిన్ని</item>
+        <item>సెట్టింగులు</item>
+        <item>వెతకండి</item>
+        <item>త్వరగా చేర్చండి</item>
+        <item>మందు</item>
+        <item>కొలత</item>
+        <item>ఆరోగ్య కొలత</item>
+        <item>ప్రిస్క్రిప్షన్</item>
+        <item>అపాయింట్‌మెంట్</item>
+        <item>ఖర్చు</item>
+        <item>వెనక్కి</item>
+        <item>తదుపరి</item>
+        <item>సేవ్ చేయండి</item>
+        <item>రద్దు చేయండి</item>
+        <item>నిర్ధారించండి</item>
+        <item>కొనసాగించండి</item>
+        <item>శుభోదయం</item>
+        <item>శుభ మధ్యాహ్నం</item>
+        <item>శుభ సాయంత్రం</item>
+        <item>ఈ రోజు మోతాదులు లేవు</item>
+        <item>తీసుకున్న మోతాదులు</item>
+        <item>ఈరోజు</item>
+        <item>రోజు</item>
+        <item>వారం</item>
+        <item>నెల</item>
+        <item>సంవత్సరం</item>
+        <item>కార్యక్రమం</item>
+        <item>చరిత్ర</item>
+        <item>మోతాదు చరిత్ర, సవరణలు</item>
+        <item>కుటుంబం</item>
+        <item>కుటుంబ సభ్యులు</item>
+        <item>కొత్త ప్రొఫైల్</item>
+        <item>పూర్తి పేరు</item>
+        <item>బంధం</item>
+        <item>భాష</item>
+        <item>యాప్ భాష</item>
+        <item>ప్రొఫైల్ వివరాలు</item>
+        <item>ప్రొఫైల్ సేవ్ చేయండి</item>
+        <item>నేను</item>
+        <item>అమ్మ</item>
+        <item>నాన్న</item>
+        <item>తాత లేదా నానమ్మ</item>
+        <item>పిల్లలు</item>
+        <item>జీవిత భాగస్వామి</item>
+        <item>ఇతర</item>
+        <item>లింగం</item>
+        <item>రక్త వర్గం</item>
+        <item>అలర్జీలు</item>
+        <item>ఆరోగ్య పరిస్థితులు</item>
+        <item>అత్యవసర పరిచయాలు</item>
+        <item>ఇష్టమైన ఆసుపత్రి</item>
+        <item>సహాయకుడు</item>
+        <item>సాధారణ</item>
+        <item>మందుల నిల్వ</item>
+        <item>పత్రాల భాండాగారం</item>
+        <item>అపాయింట్‌మెంట్లు</item>
+        <item>వైద్యుల జాబితా</item>
+        <item>ఖర్చులు</item>
+        <item>చికిత్స, డిశ్చార్జ్</item>
+        <item>మందులు కొనడానికి రిమైండర్లు</item>
+        <item>నివేదికలు</item>
+        <item>ప్రయాణం</item>
+        <item>మందును స్కాన్ చేయండి</item>
+        <item>అత్యవసర కార్డు</item>
+        <item>కుటుంబ రికార్డింగులు</item>
+        <item>విడ్జెట్లు</item>
+        <item>హోమ్ మార్చండి</item>
+        <item>సహాయక విధానం</item>
+        <item>యాప్ లాక్</item>
+        <item>బ్యాకప్, పునరుద్ధరణ</item>
+        <item>మందు చేర్చండి</item>
+        <item>మందు సవరించండి</item>
+        <item>మందు వివరాలు</item>
+        <item>మందు పేరు</item>
+        <item>ఫోటో ఎంచుకోండి</item>
+        <item>మందు బలం</item>
+        <item>మోతాదు పరిమాణం</item>
+        <item>మోతాదు ప్రమాణం</item>
+        <item>అదనపు గమనికలు</item>
+        <item>మాత్ర</item>
+        <item>క్యాప్సూల్</item>
+        <item>సిరప్</item>
+        <item>ఇంజెక్షన్</item>
+        <item>చుక్కలు</item>
+        <item>ఇన్హేలర్</item>
+        <item>క్రీమ్</item>
+        <item>పొడి</item>
+        <item>షెడ్యూల్</item>
+        <item>ఎన్నిసార్లు?</item>
+        <item>రోజుకు ఒకసారి</item>
+        <item>రోజుకు రెండుసార్లు</item>
+        <item>రోజుకు మూడు సార్లు</item>
+        <item>అనుకూలం</item>
+        <item>ఎంచుకున్న రోజులు</item>
+        <item>ప్రతి కొన్ని రోజులకు</item>
+        <item>గంటల వ్యవధిలో</item>
+        <item>ఒకసారి</item>
+        <item>ప్రతి వారం పునరావృతం</item>
+        <item>సోమవారం</item>
+        <item>మంగళవారం</item>
+        <item>బుధవారం</item>
+        <item>గురువారం</item>
+        <item>శుక్రవారం</item>
+        <item>శనివారం</item>
+        <item>ఆదివారం</item>
+        <item>తొలగించు</item>
+        <item>ఎంచుకున్న రోజులలో సమయాలు</item>
+        <item>రిమైండర్ సమయం</item>
+        <item>సమయం చేర్చండి</item>
+        <item>తదుపరి రిమైండర్లు</item>
+        <item>చికిత్స తేదీలు</item>
+        <item>నిరంతరం</item>
+        <item>ముగింపు తేదీ</item>
+        <item>చికిత్స రోజులు</item>
+        <item>సూచనలు</item>
+        <item>భోజనానికి ముందు</item>
+        <item>భోజనం తర్వాత</item>
+        <item>భోజనంతో</item>
+        <item>ఖాళీ కడుపుతో</item>
+        <item>ప్రాధాన్యత లేదు</item>
+        <item>ఇతర సూచనలు</item>
+        <item>నిల్వ</item>
+        <item>నిల్వ లెక్క ప్రారంభించండి</item>
+        <item>ప్రస్తుత నిల్వ</item>
+        <item>మోతాదుకు పరిమాణం</item>
+        <item>తక్కువ నిల్వ పరిమితి</item>
+        <item>మందు తనిఖీ</item>
+        <item>మందు సేవ్ చేయండి</item>
+        <item>తీసుకున్నాను</item>
+        <item>మళ్లీ గుర్తు చేయండి</item>
+        <item>వదిలేయండి</item>
+        <item>తీసుకున్నాను</item>
+        <item>వదిలేయండి</item>
+        <item>వదిలినది</item>
+        <item>తప్పిపోయింది</item>
+        <item>రాబోయేది</item>
+        <item>మళ్లీ గుర్తు చేయండి</item>
+        <item>మళ్లీ గుర్తు చేయండి</item>
+        <item>ఈ మోతాదు వదిలేయాలా?</item>
+        <item>కారణం (ఐచ్ఛికం)</item>
+        <item>మందు రిమైండర్</item>
+        <item>చూడటానికి అన్‌లాక్ చేయండి</item>
+        <item>అన్నీ</item>
+        <item>చురుకైనవి</item>
+        <item>నిలిపినవి</item>
+        <item>పూర్తయింది</item>
+        <item>తక్కువ నిల్వ</item>
+        <item>గడువు ముగిసింది</item>
+        <item>త్వరలో గడువు ముగుస్తుంది</item>
+        <item>మందులు వెతకండి</item>
+        <item>అలారం తనిఖీ</item>
+        <item>అలారం సెట్టింగులు</item>
+        <item>స్వరం, భాష</item>
+        <item>రూపం</item>
+        <item>సౌలభ్యం</item>
+        <item>గోప్యత, సమాచారం</item>
+        <item>వృద్ధుల విధానం</item>
+        <item>కొలత చేర్చండి</item>
+        <item>అపాయింట్‌మెంట్ చేర్చండి</item>
+        <item>పత్రం చేర్చండి</item>
+        <item>ఖర్చు చేర్చండి</item>
+        <item>బ్యాచ్ చేర్చండి</item>
+        <item>కొలత సేవ్ చేయండి</item>
+        <item>అపాయింట్‌మెంట్ సేవ్ చేయండి</item>
+        <item>ఖర్చు సేవ్ చేయండి</item>
+        <item>పత్రం సేవ్ చేయండి</item>
+        <item>బ్యాచ్ సేవ్ చేయండి</item>
+        <item>రక్తపోటు</item>
+        <item>రక్తంలో చక్కెర</item>
+        <item>గుండె వేగం</item>
+        <item>బరువు</item>
+        <item>ఉష్ణోగ్రత</item>
+        <item>ఆక్సిజన్ స్థాయి</item>
+        <item>ఎత్తు</item>
+        <item>నీరు</item>
+        <item>నిద్ర</item>
+        <item>మొత్తం</item>
+        <item>విలువ</item>
+        <item>ప్రమాణం</item>
+        <item>గమనికలు</item>
+        <item>వైద్యుని పేరు</item>
+        <item>అలారం స్థితి</item>
+        <item>మళ్లీ తనిఖీ చేయండి</item>
+        <item>రిమైండర్లు సెట్ చేయండి</item>
+        <item>వారంలో కనీసం ఒక రోజు ఎంచుకోండి.</item>
+        <item>పేరు, సున్నా కంటే ఎక్కువ పరిమాణం, ప్రమాణం నమోదు చేయండి.</item>
+        <item>భవిష్యత్తు సమయాన్ని ఎంచుకోండి.</item>
+        <item>ఒక్కోసారి మోతాదు</item>
+        <item>పరిమాణం</item>
+        <item>యూనిట్ ఎంచుకోండి</item>
+        <item>ఇతర యూనిట్</item>
+        <item>{dose} తీసుకోండి</item>
+        <item>ఒక్కసారి తీసుకునే పరిమాణం నమోదు చేయండి. మందు బలం వేరు.</item>
+        <item>మాత్ర</item>
+        <item>మాత్రలు</item>
+        <item>క్యాప్సూల్</item>
+        <item>క్యాప్సూల్స్</item>
+        <item>చుక్క</item>
+        <item>చుక్కలు</item>
+        <item>యూనిట్</item>
+        <item>యూనిట్లు</item>
+        <item>పఫ్</item>
+        <item>పఫ్‌లు</item>
+        <item>ప్యాచ్</item>
+        <item>ప్యాచ్‌లు</item>
+        <item>స్ప్రే</item>
+        <item>స్ప్రేలు</item>
+        <item>సాచెట్</item>
+        <item>సాచెట్లు</item>
+        <item>షెడ్యూల్ సమయం</item>
+        <item>చివరి నమోదు</item>
+        <item>గత అలారం సమస్య</item>
+        <item>మూసివేయండి</item>
+        <item>ఫోటో తొలగించండి</item>
+        <item>సోమ–శుక్ర</item>
+        <item>శని–ఆది</item>
+        <item>మళ్లీ ప్రారంభిస్తే</item>
+        <item>1 నుంచి 365 మధ్య విరామం ఎంచుకోండి.</item>
+        <item>ప్రతి సమయం వేరుగా ఉండాలి.</item>
+        <item>చికిత్స తేదీలు, వ్యవధి తనిఖీ చేయండి.</item>
+        <item>ఈ తేదీల్లో రిమైండర్లు లేవు. రోజు, సమయం లేదా ముగింపు తేదీ మార్చండి.</item>
+        <item>సూచనలు నమోదు చేయండి.</item>
+        <item>ఋణ సంఖ్యలు వాడకండి. మూడు దశాంశాల వరకు నమోదు చేయండి. వినియోగం సున్నా కంటే ఎక్కువ ఉండాలి.</item>
+        <item>చివరి సమయం తొలగించండి</item>
+        <item>ప్రతి N గంటలకు</item>
+        <item>సమూహ నిర్ధారణను సమీక్షించండి</item>
+        <item>నిమిషాలు (1–1440)</item>
+        <item>నోటిఫికేషన్లు ఆఫ్‌లో ఉన్నాయి · సెట్టింగ్‌లు చూడండి</item>
+        <item>ఆలస్యం కావచ్చు · సెట్టింగ్‌లు చూడండి</item>
+        <item>నోటిఫికేషన్ మాత్రమే · సెట్టింగ్‌లు చూడండి</item>
+        <item>చూడడానికి, వాయిదా వేయడానికి లేదా మోతాదు నమోదు చేయడానికి తెరవండి</item>
+        <item>MediTime రిమైండర్</item>
+        <item>రిమైండర్ చూడండి</item>
+        <item>క్యాలెండర్ చూడడానికి MediTime తెరవండి</item>
+        <item>రిమైండర్లు సరిచేయడానికి MediTime తెరవండి</item>
+        <item>నిల్వ అయిపోయింది</item>
+        <item>మందు నిల్వ తక్కువ</item>
+        <item>MediTimeలో నిల్వ చూడండి</item>
+        <item>క్యాలెండర్ రిమైండర్</item>
+        <item>నిల్వ తేదీ</item>
+        <item>కొలత రిమైండర్</item>
+        <item>చికిత్స ముగింపు తేదీ</item>
+        <item>మందు తీసుకోవడం మర్చిపోకండి.</item>
+        <item>మీ రోజువారీ మందుల సమయాలను నిర్వహించండి.</item>
+        <item>మీ ఆరోగ్య సమాచారం మీ పరికరంలోనే ఉంటుంది.</item>
+        <item>ఆఫ్‌లైన్‌లో కూడా మోగే రిమైండర్లు పెట్టండి.</item>
+        <item>రాబోయే మోతాదులు చూడండి, తీసుకున్నవి నమోదు చేయండి, నిల్వ గమనించండి.</item>
+        <item>ఖాతా లేదా ఇంటర్నెట్ అవసరం లేదు. రికార్డులు, ఫోటోలు ప్రైవేట్ నిల్వలో ఉంటాయి.</item>
+        <item>ఆన్</item>
+        <item>ఆఫ్</item>
+        <item>తదుపరి రిమైండర్</item>
+        <item>రిమైండర్లు లేవు</item>
+        <item>చివరిసారి అలారం మోగిన సమయం</item>
+        <item>నోటిఫికేషన్లు</item>
+        <item>రిమైండర్ చూసి మోతాదు ఎంపికలు తెరవండి.</item>
+        <item>అలారాలు, రిమైండర్లు</item>
+        <item>ఖచ్చిత సమయ అనుమతి లేకపోతే ఆలస్యం కావచ్చు లేదా నోటిఫికేషన్ మాత్రమే కనిపించవచ్చు.</item>
+        <item>పూర్తి తెర</item>
+        <item>లాక్ స్క్రీన్‌పై అలారం చూపండి. లేకపోతే నోటిఫికేషన్ చూడండి.</item>
+        <item>బ్యాటరీ సెట్టింగ్‌లు</item>
+        <item>అనుమతి ఇవ్వండి</item>
+        <item>30 సెకన్లలో అలారం పరీక్షించండి</item>
+        <item>అలారాలు సరిచేసి మళ్లీ సెట్ చేయండి</item>
+        <item>క్రమం ఎంచుకోండి</item>
+        <item>మందులు కనుగొనలేదు</item>
+        <item>ఫిల్టర్ మార్చండి లేదా మందు జోడించండి.</item>
+        <item>మందు జోడించి రోజులు ఎంచుకోడానికి + నొక్కండి.</item>
+        <item>తేదీల కింద చుక్కలు షెడ్యూల్ చేసిన మోతాదులను చూపుతాయి.</item>
+        <item>ఈ రోజు మోతాదులు లేవు</item>
+        <item>మిగిలినవి</item>
+        <item>తప్పినవి</item>
+        <item>మోతాదు సమయం</item>
+        <item>తదుపరిది రేపు</item>
+        <item>నిల్వ ట్రాకింగ్ ఆఫ్</item>
+        <item>ట్రాకింగ్ ఆన్‌లో ఉంది · ఆఫ్ చేయండి</item>
+        <item>మొదటి రోజుతో సహా రోజులు</item>
+        <item>అలారాలు</item>
+        <item>స్వరం</item>
+        <item>గోప్యత</item>
+        <item>MediTime గురించి</item>
+        <item>వివరాలు</item>
+        <item>థీమ్</item>
+        <item>సిస్టమ్</item>
+        <item>లైట్</item>
+        <item>డార్క్</item>
+        <item>24 గంటల సమయం</item>
+        <item>స్వర రిమైండర్లు</item>
+        <item>మాట్లాడే భాష</item>
+        <item>మాట్లాడే వేగం</item>
+        <item>ఆఫ్‌లైన్ స్వరం వినండి</item>
+        <item>సిస్టమ్ అలారం ధ్వని</item>
+        <item>ఎంచుకున్న రింగ్‌టోన్ మార్చండి</item>
+        <item>డిఫాల్ట్ ధ్వని పునరుద్ధరించండి</item>
+        <item>వైబ్రేషన్</item>
+        <item>అలారం వ్యవధి · సెకన్లు</item>
+        <item>వాయిదా వ్యవధి · నిమిషాలు</item>
+        <item>పునరావృత విరామం · నిమిషాలు</item>
+        <item>గరిష్ఠ పునరావృత్తులు</item>
+        <item>తప్పినట్లు గుర్తించే వ్యవధి · నిమిషాలు</item>
+        <item>లాక్‌లో వివరాలు దాచండి</item>
+        <item>మందు వివరాలు చదవడం ఆపండి</item>
+        <item>డేటా మొత్తం తొలగించండి</item>
+        <item>మొత్తం డేటా తొలగించాలా?</item>
+        <item>దీన్ని వెనక్కి తీసుకోలేరు. అన్ని రిమైండర్లు ఆగిపోతాయి.</item>
+        <item>దశాంశ బిందువు వాడండి. వేల స్థానంలో కామాలు వాడవద్దు.</item>
+        <item>సేవ్ అయింది. అలారం సెట్టింగ్‌లు తనిఖీ చేయండి.</item>
+        <item>అలారం షెడ్యూల్ తనిఖీ చేయండి</item>
+        <item>బ్రాండ్</item>
+        <item>సాధారణ పేరు</item>
+        <item>రకం</item>
+        <item>తయారీదారు</item>
+        <item>బ్యాచ్ సంఖ్య</item>
+        <item>తయారీ తేదీ</item>
+        <item>కనీస పరిమితి</item>
+        <item>కొనుగోలు తేదీ</item>
+        <item>ధర</item>
+        <item>స్థానం</item>
+        <item>భాగస్వామ్యం</item>
+        <item>హెచ్చరిక రోజులు</item>
+        <item>వర్గం</item>
+        <item>డాక్టర్</item>
+        <item>ఆసుపత్రి</item>
+        <item>తదుపరి సందర్శన</item>
+        <item>ట్యాగ్‌లు</item>
+        <item>ప్రత్యేకత</item>
+        <item>క్లినిక్</item>
+        <item>చిరునామా</item>
+        <item>ఫోన్</item>
+        <item>సంప్రదింపు రుసుము</item>
+        <item>కారణం</item>
+        <item>రిమైండర్లు</item>
+        <item>పునరావృత విరామం (రోజులు)</item>
+        <item>ఈ తేదీ వరకు పునరావృతం</item>
+        <item>డయాస్టోలిక్</item>
+        <item>నాడి</item>
+        <item>సందర్భం</item>
+        <item>కనిష్ఠ లక్ష్యం</item>
+        <item>గరిష్ఠ లక్ష్యం</item>
+        <item>కరెన్సీ</item>
+        <item>సేవాదారు</item>
+        <item>చెల్లింపు విధానం</item>
+        <item>గమ్యస్థానం</item>
+        <item>తిరుగు తేదీ</item>
+        <item>తిరుగు సమయం</item>
+        <item>ఇంటి సమయ మండలం</item>
+        <item>గమ్యస్థాన సమయ మండలం</item>
+        <item>అదనపు రోజులు</item>
+        <item>ప్రొఫైళ్లు</item>
+        <item>మందుల దుకాణం</item>
+        <item>కేటాయింపు</item>
+        <item>షెడ్యూల్ ఐడీ</item>
+        <item>పత్రం శీర్షిక</item>
+        <item>కొలత</item>
+        <item>ప్రయాణం పేరు</item>
+        <item>వివరణ</item>
+        <item>రికార్డింగ్ పేరు</item>
+        <item>చికిత్స సమూహం</item>
+        <item>రక్త పరీక్ష</item>
+        <item>ఎక్స్‌రే</item>
+        <item>డిశ్చార్జ్ సారాంశం</item>
+        <item>వైద్య బిల్లు</item>
+        <item>టీకా</item>
+        <item>బీమా</item>
+        <item>వైద్య సంప్రదింపు</item>
+        <item>ప్రయోగశాల</item>
+        <item>పరికరాలు</item>
+        <item>సూచించిన దశ జోడించండి</item>
+        <item>ప్రిస్క్రిప్షన్ జోడించండి</item>
+        <item>ఆర్కైవ్ చేయండి</item>
+        <item>పుట్టిన తేదీ తనిఖీ చేయండి</item>
+        <item>QR చిత్రం ఎంచుకోండి</item>
+        <item>ప్రొఫైల్ ఫోటో ఎంచుకోండి</item>
+        <item>ఏమి చూపాలో ఎంచుకోండి</item>
+        <item>పూర్తి సారాంశం</item>
+        <item>నిల్వ మార్పు నిర్ధారించండి</item>
+        <item>సూచించిన దశ నిర్ధారించండి</item>
+        <item>రికార్డు సరిచేయండి</item>
+        <item>నిల్వ సరిచేయండి</item>
+        <item>అత్యవసర QR సృష్టించండి</item>
+        <item>అంచులు 5% కత్తిరించండి</item>
+        <item>డిఫాల్ట్ కరెన్సీ</item>
+        <item>తొలగించండి</item>
+        <item>ప్రొఫైల్ తొలగించండి</item>
+        <item>రికార్డు తొలగించండి</item>
+        <item>వేరు చేయండి</item>
+        <item>పరీక్ష అలారం ఆపండి</item>
+        <item>పత్రం అందుబాటులో లేదు</item>
+        <item>ప్రొఫైల్, పరిచయాలు మార్చండి</item>
+        <item>రికార్డు మార్చండి</item>
+        <item>ఎంచుకున్న కాలాన్ని CSVగా ఎగుమతి చేయండి</item>
+        <item>ఫిల్టర్లు</item>
+        <item>పూర్తి చరిత్ర</item>
+        <item>ఎత్తు (మి.మీ.)</item>
+        <item>నిష్క్రియ సమయం · నిమిషాలు</item>
+        <item>చిత్రం లేదా PDF దిగుమతి చేయండి</item>
+        <item>PDFలో చేర్చండి</item>
+        <item>బ్యాకప్ తనిఖీ చేయండి</item>
+        <item>గత 7 రోజులు</item>
+        <item>మందు లేబుల్</item>
+        <item>నెలవారీ బడ్జెట్ (ఐచ్ఛికం)</item>
+        <item>నెలవారీ బడ్జెట్ చేరుకుంది</item>
+        <item>కొత్త నిల్వ స్థానం</item>
+        <item>కార్యక్రమాలు కనుగొనలేదు.</item>
+        <item>రికార్డులు కనుగొనలేదు.</item>
+        <item>ఈ తేదీలకు కొలతలు లేవు.</item>
+        <item>ఫలితాలు లేవు</item>
+        <item>విడ్జెట్లు లేవు</item>
+        <item>మీరు ఇచ్చిన పరిధికి వెలుపల</item>
+        <item>PDF నివేదికలు</item>
+        <item>ప్యాకింగ్ PDF</item>
+        <item>లేబుల్ ఫోటో తీయండి</item>
+        <item>పేజీ ఫోటో తీయండి</item>
+        <item>యూనిట్‌తో సూచించిన మోతాదు</item>
+        <item>A4 పేజీ చూడండి</item>
+        <item>నివేదిక చూడండి</item>
+        <item>మునుపటి</item>
+        <item>ముద్రించండి</item>
+        <item>ప్రొఫైల్ ప్రాధాన్యతలు</item>
+        <item>QR లేబుల్</item>
+        <item>సంప్రదింపు ఖర్చు నమోదు చేయండి</item>
+        <item>సందేశం రికార్డ్ చేయండి</item>
+        <item>కొనుగోలు ఖర్చు నమోదు చేయండి</item>
+        <item>రికార్డు అందుబాటులో లేదు</item>
+        <item>మళ్లీ నింపండి</item>
+        <item>ముసాయిదా దశ తొలగించండి</item>
+        <item>సమీక్షించి ప్రారంభించండి</item>
+        <item>ఆగిన పునరుద్ధరణను సమీక్షించండి</item>
+        <item>భర్తీని సమీక్షించండి</item>
+        <item>తిప్పండి</item>
+        <item>బడ్జెట్ సేవ్ చేయండి</item>
+        <item>కాపీ సేవ్ చేయండి</item>
+        <item>ఎన్‌క్రిప్ట్ చేసిన ఫైల్ సేవ్ చేయండి</item>
+        <item>మందు లేబుల్ స్కాన్ చేయండి</item>
+        <item>తదుపరి సందర్శన నిర్ణయించండి</item>
+        <item>పంచుకోండి</item>
+        <item>మరిన్ని చూపండి</item>
+        <item>తెరపై ఫోటో చూపండి</item>
+        <item>నిల్వ మార్పులు</item>
+        <item>రికార్డింగ్ ఆపండి</item>
+        <item>ప్రయాణికులు</item>
+        <item>చికిత్స క్రమం</item>
+        <item>MediTime అన్‌లాక్ చేయండి</item>
+        <item>రాబోయే రిమైండర్లు</item>
+        <item>పిన్ వాడండి</item>
+        <item>బయోమెట్రిక్ వాడండి</item>
+        <item>ధృవీకరించిన వివరాలు</item>
+        <item>వాలెట్ PDF · ఎంచుకున్న వచనం</item>
+        <item>వెడల్పు (మి.మీ.)</item>
+        <item>మీ హోమ్ పేజీ</item>
+        <item>స్కాన్</item>
+        <item>విశ్లేషణ</item>
+        <item>స్కాన్ చేసి సరిపోల్చండి</item>
+        <item>ఫోటో తీయండి</item>
+        <item>ప్యాకేజీ</item>
+        <item>గుర్తించిన పంక్తులు</item>
+        <item>ప్రతి వివరాన్ని తనిఖీ చేయండి</item>
+        <item>యూనిట్‌తో మోతాదు</item>
+        <item>రోజుకు ఎన్నిసార్లు</item>
+        <item>సమయాలు (HH:mm, కామాలతో వేరు చేయండి)</item>
+        <item>రోజులు</item>
+        <item>ఆహార సూచనలు</item>
+        <item>ప్రణాళిక పోలిక</item>
+        <item>కొత్త ప్రణాళిక చూడండి</item>
+        <item>వాయిదా వేసి పాత షెడ్యూల్ ఉంచండి</item>
+        <item>గుర్తించిన పంక్తులకు తిరిగి వెళ్ళండి</item>
+        <item>డాక్టర్ కోసం ప్రశ్నల PDF</item>
+        <item>గోప్యత, AI పారదర్శకత</item>
+        <item>రాబోయే వారం</item>
+        <item>షెడ్యూల్, నమోదు</item>
+        <item>బలంలో తేడా ఉండవచ్చు</item>
+        <item>పేరులో తేడా ఉండవచ్చు</item>
+        <item>ముద్రించిన గడువు ముగిసింది</item>
+        <item>తగిన సమాచారం లేదు</item>
+        <item>సేవ్ చేసిన మందుతో సరిపోల్చండి</item>
+        <item>మోడల్ ఎలా నేర్చుకుంటుంది</item>
+        <item>ఏ రిమైండర్లు గమనించాలి?</item>
+        <item>నా చరిత్ర</item>
+        <item>నమూనా డేటా</item>
+        <item>నిర్ధారణ లేని రిమైండర్లు</item>
+    </string-array>
+</resources>

@@ -1,0 +1,32 @@
+<resources>
+    <style name="App" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#0F766E</item>
+    </style>
+    <string name="app_name">MediTime Rhythm</string>
+    <string name="home">Home</string>
+    <string name="meds">Medicines</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+    <string name="add">Add medicine</string>
+    <string name="specific_days">Specific days</string>
+    <string name="weekly">Repeat every week</string>
+    <string name="workweek">Mon–Fri</string>
+    <string name="weekend">Sat–Sun</string>
+    <string name="clear_days">Clear</string>
+    <string name="reminder_preview">Next reminders</string>
+    <string name="inactive_preview">Preview if resumed</string>
+    <string name="reminder">Medicine reminder</string>
+    <string-array name="welcome">
+        <item>Never miss your medicine.</item>
+        <item>Manage your daily medication schedule.</item>
+        <item>Your health data stays on your device.</item>
+    </string-array>
+    <string name="health">Health</string>
+    <string name="more">More</string>
+    <string name="calendar">Calendar</string>
+    <string name="widget0">Next medicine</string>
+    <string name="widget1">Today\'s medicines</string>
+    <string name="widget2">Daily progress</string>
+    <string name="widget3">Family overview</string>
+    <string name="widget4">Quick actions</string>
+</resources>

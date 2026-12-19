@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/box" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="10dp" android:background="#084C49">
+<TextView android:id="@+id/banner" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="14sp" android:textColor="#96F3D7" android:text="@string/app_name"/>
+<TextView android:id="@+id/summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#FFFFFF"/>
+<ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp"/>
+<LinearLayout android:id="@+id/shortcuts" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:id="@+id/med" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:gravity="center" android:textSize="13sp" android:textColor="#FFFFFF"/>
+<TextView android:id="@+id/read" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:gravity="center" android:textSize="13sp" android:textColor="#FFFFFF"/>
+<TextView android:id="@+id/dates" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:gravity="center" android:textSize="13sp" android:textColor="#FFFFFF"/>
+<TextView android:id="@+id/cab" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:gravity="center" android:textSize="13sp" android:textColor="#FFFFFF"/>
+</LinearLayout></LinearLayout>

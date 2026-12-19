@@ -1,0 +1,30 @@
+Zelvix|19 mg|1 tablet|1|16:00|14|after food
+Zelvex|20 mcg|1 tablet|1|21:00|14|after food
+Fomira|17 g|1 tablet|1|15:00|14|after food
+Paldora|18 mg|1 tablet|1|10:00|14|after food
+Unixa|20 mcg||1|10:00|14|after food
+Zelvix|7 g|1 tablet|1|16:00|14|after food
+Zelvex|16 mg|1 tablet|1|10:00|14|after food
+Fomira|15 mcg|1 tablet|1|20:00|14|after food
+Paldora|18 g|1 tablet|1|08:00|14|after food
+Unixa|11 mg|1 tablet|1|21:00|14|after food
+Zelvix|6 mcg||1|17:00|14|after food
+Zelvex|9 g|1 tablet|1|12:00|14|after food
+Fomira|15 mg|1 tablet|1|14:00|14|after food
+Paldora|12 mcg|1 tablet|1|08:00|14|after food
+Unixa|8 g|1 tablet|1|20:00|14|after food
+Zelvix|8 mg|1 tablet|1|20:00|14|after food
+Zelvex|4 mcg||1|05:00|14|after food
+Fomira|1 g|1 tablet|1|18:00|14|after food
+Paldora|19 mg|1 tablet|1|08:00|14|after food
+Unixa|7 mcg|1 tablet|1|17:00|14|after food
+Zelvix|15 g|1 tablet|1|15:00|14|after food
+Zelvex|18 mg|1 tablet|1|07:00|14|after food
+Fomira|15 mcg||1|07:00|14|after food
+Paldora|9 g|1 tablet|1|21:00|14|after food
+Unixa|11 mg|1 tablet|1|16:00|14|after food
+Zelvix|15 mcg|1 tablet|1|05:00|14|after food
+Zelvex|6 g|1 tablet|1|07:00|14|after food
+Fomira|3 mg|1 tablet|1|06:00|14|after food
+Paldora|1 mcg||1|07:00|14|after food
+Unixa|2 g|1 tablet|1|18:00|14|after food

@@ -1,0 +1,1 @@
+The document model processes pixels. The reminder model processes only timestamps and completed log outcomes within a profile. Neither model writes an alarm. The user confirms a schedule through the repository. See ARCHITECTURE.md.
