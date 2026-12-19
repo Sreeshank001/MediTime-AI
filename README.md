@@ -2,9 +2,9 @@
 
 **Plan refills, spot possible waste and review prescription changes offline.** Android 8.0+ · Healthcare & Environmental
 
-[Watch the GenHacks demo on YouTube](https://youtu.be/wvfndJNj6M0) · 2 min 17 sec · [Try the app in your browser](https://appetize.io/app/b_q4lqi4v5tjes4bd24antl4rtbe?device=pixel7&osVersion=13.0&toolbar=true)
+[Watch the GenHacks demo on YouTube](https://youtu.be/wvfndJNj6M0) · 2 min 17 sec · [Launch GenHacks on Appetize (sign-in required)](https://appetize.io/launch/app/android/dev.meditime.genhacks.demo?device=pixel7&osVersion=13.0&toolbar=true)
 
-The Appetize demo opens a Pixel 7 running Android 13. It links to the earlier demo and may lack the GenHacks refill and waste forecasts. Use the fictional sample data only.
+The GenHacks demo targets a Pixel 7 running Android 13. Appetize requires sign-in and may restrict access to the workspace. If you cannot open the app, watch the walkthrough above or [build the demo locally](#build-from-source). Use fictional data only.
 
 Lakshmi has two Taviron tablets left and nine Veluna tablets in her cabinet. Which supply needs attention first? MediTime walks through her schedule, shows when stock falls short and estimates what might remain at expiry. If a new prescription changes the strength, the old stock needs another look.
 
