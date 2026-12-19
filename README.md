@@ -4,13 +4,23 @@
 
 [Watch the GenHacks demo on YouTube](https://youtu.be/wvfndJNj6M0) · 2 min 17 sec · [Try the GenHacks demo in your browser](https://appetize.io/app/b_te5bxbcqqxewtalai7rdeosru4)
 
+[![MediTime AI on Android with the daily medication schedule](docs/gallery/01-MediTime-AI.png)](docs/gallery/01-MediTime-AI.png)
+
 Select **Tap to Start** in Appetize, then **Start family demo** in MediTime AI. The demo runs on a Pixel 7 with Android 13. No sign-in or APK download is required. Use only fictional data.
 
 Lakshmi has two Taviron tablets left and nine Veluna tablets in her cabinet. Which supply needs attention first? MediTime walks through her schedule, shows when stock falls short and estimates what might remain at expiry. If a new prescription changes the strength, the old stock needs another look.
 
-| A refill coming up | Possible surplus | A change to investigate |
-|---|---|---|
-| ![Medication overview with Taviron shortage](docs/images/demo-overview.png) | ![Veluna estimate before expiry](docs/images/demo-waste.png) | ![Forecast paused after a strength change](docs/images/demo-check.png) |
+## Feature gallery
+
+Select any image to view it at full size.
+
+| Refill forecast | Possible waste |
+|:---:|:---:|
+| [![Two Taviron tablets remain and the first shortage is forecast for December 22](docs/gallery/02-Refill-Forecast.png)](docs/gallery/02-Refill-Forecast.png) | [![Five of nine Veluna tablets may remain at expiry](docs/gallery/03-Possible-Waste.png)](docs/gallery/03-Possible-Waste.png) |
+| **Offline scanning** | **Prescription review** |
+| [![Review the strength, quantity and time extracted from the printed prescription](docs/gallery/04-Offline-Scanning.png)](docs/gallery/04-Offline-Scanning.png) | [![Compare the saved 10 mg strength with the proposed 20 mg strength](docs/gallery/05-Prescription-Review.png)](docs/gallery/05-Prescription-Review.png) |
+| **Cabinet check** | **Reminder insights** |
+| [![The app pauses the forecast when the cabinet and plan disagree](docs/gallery/06-Cabinet-Check.png)](docs/gallery/06-Cabinet-Check.png) | [![34 of 56 evening reminders went unanswered in the fictional example](docs/gallery/07-Explainable-AI.png)](docs/gallery/07-Explainable-AI.png) |
 
 ## Try the demo
 
@@ -30,9 +40,18 @@ Use the [demo build](#build-from-source) on a dedicated test device. It creates 
 
 This prototype has no clinical validation. Estimates assume pending doses follow the plan. They never change inventory or reminders. Do not change a dose to use surplus. Discuss discrepancies with a pharmacist or prescriber.
 
+<details>
+<summary>View the original phone screenshots</summary>
+
+| A refill coming up | Possible surplus | A change to investigate |
+|---|---|---|
+| ![Medication overview with Taviron shortage](docs/images/demo-overview.png) | ![Veluna estimate before expiry](docs/images/demo-waste.png) | ![Forecast paused after a strength change](docs/images/demo-check.png) |
+
 | Review the change | Check the package | Inspect the evidence |
 |---|---|---|
 | ![Compare 10 and 20 mg](docs/images/demo-compare.png) | ![Label mismatch](docs/images/demo-mismatch.png) | ![Evidence behind the forecast](docs/images/demo-insights.png) |
+
+</details>
 
 [Demo script](DEMO_SCRIPT.md) · [Features](FEATURES.md) · [Limitations](KNOWN_LIMITATIONS.md)
 
