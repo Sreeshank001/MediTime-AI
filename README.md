@@ -2,6 +2,8 @@
 
 **Plan refills, spot possible waste and review prescription changes offline.** Android 8.0+ · Healthcare & Environmental
 
+[Watch the GenHacks demo on YouTube](https://youtu.be/wvfndJNj6M0) · 2 min 17 sec
+
 Lakshmi has two Taviron tablets left and nine Veluna tablets in her cabinet. Which supply needs attention first? MediTime walks through her schedule, shows when stock falls short and estimates what might remain at expiry. If a new prescription changes the strength, the old stock needs another look.
 
 | A refill coming up | Possible surplus | A change to investigate |

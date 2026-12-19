@@ -33,4 +33,4 @@ Independent review identified strength conflicts, same-day duplication after tim
 
 ## Submission
 
-Choose Healthcare & Environmental if eligible. The original project predates this adaptation. Confirm the original start date against the [event rules](https://genhacks-open.devpost.com/rules) before entering. No GenHacks public repository, video or live demo URL is configured here.
+Choose Healthcare & Environmental if eligible. The original project predates this adaptation. Confirm the original start date against the [event rules](https://genhacks-open.devpost.com/rules) before entering. [Source code](https://github.com/Sreeshank001/MediTime-AI) · [Watch the GenHacks demo on YouTube](https://youtu.be/wvfndJNj6M0)
